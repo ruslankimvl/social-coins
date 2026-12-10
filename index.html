@@ -89,9 +89,8 @@ input:focus, select:focus { outline: none; border-color: var(--primary); box-sha
 .c3.tile { background: rgba(45, 202, 140, .16); color: var(--green); }
 
 /* pixel coin: 12-frame sprite, 40px grid shown at whole multiples so pixels stay crisp */
-.coin { display: block; width: 120px; height: 120px; flex: none; background: url(coin-sprite.png) 0 0 / 1200% 100% no-repeat; image-rendering: pixelated; image-rendering: crisp-edges; image-rendering: pixelated; animation: coin-spin 1.3s steps(12) infinite; position: relative; z-index: 1; }
+.coin { display: block; width: 120px; height: 120px; flex: none; background: url(coin-sprite.png?v=3) 0 0 / 1200% 100% no-repeat; image-rendering: pixelated; image-rendering: crisp-edges; image-rendering: pixelated; animation: coin-spin 1.3s steps(12) infinite; position: relative; z-index: 1; }
 @keyframes coin-spin { to { background-position: 109.0909% 0; } }
-@media (prefers-reduced-motion: reduce) { .coin { animation: none; } }
 
 /* login */
 .login-wrap { min-height: 100%; display: flex; flex-direction: column; align-items: center; padding: 20px 16px 40px; gap: 26px; }
